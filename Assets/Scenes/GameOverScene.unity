@@ -584,7 +584,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 1
     m_LineSpacing: 1
-  m_Text: 'SIGUIENTE: DIA 2 / 10   -   META 60%'
+  m_Text: 'SIGUIENTE: DÍA 2 / 10   -   META 60%'
 --- !u!222 &297792877
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -742,7 +742,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 1
     m_LineSpacing: 1
-  m_Text: OBJETIVO DEL DIA 1   60%
+  m_Text: OBJETIVO DEL DÍA 1   60%
 --- !u!222 &419293040
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -1050,7 +1050,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 1
     m_LineSpacing: 1
-  m_Text: ENTER para avanzar   |   ESC para volver al menu
+  m_Text: ENTER para avanzar   |   ESC para volver al menú
 --- !u!222 &586367824
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -1737,7 +1737,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 1
     m_LineSpacing: 1
-  m_Text: DIA 1 SUPERADO
+  m_Text: DÍA 1 SUPERADO
 --- !u!222 &1126561172
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -1927,7 +1927,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 1
     m_LineSpacing: 1
-  m_Text: SIGUIENTE DIA
+  m_Text: SIGUIENTE DÍA
 --- !u!222 &1287173676
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -2006,7 +2006,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 1
     m_LineSpacing: 1
-  m_Text: MENU
+  m_Text: MENÚ
 --- !u!222 &1383048954
 CanvasRenderer:
   m_ObjectHideFlags: 0

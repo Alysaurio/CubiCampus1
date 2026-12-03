@@ -492,7 +492,7 @@ public class Student : MonoBehaviour
 
         AudioManager.Play(Sfx.Pack, 0.9f, 1f);
         if (readyBox != null) readyBox.gameObject.SetActive(false);
-        game.SetMessage("Clic repetido para que se vaya!", 1.4f);
+        game.SetMessage("¡Clic repetido para que se vaya!", 1.4f);
     }
 
     /// <summary>Cada clic quita tiempo de salida. Devuelve true si el clic se aprovecho.</summary>

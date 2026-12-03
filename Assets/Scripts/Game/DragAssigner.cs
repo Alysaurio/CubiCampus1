@@ -170,7 +170,7 @@ public class DragAssigner : MonoBehaviour
         scrubbingSeat = seat;
         lastScrubWorld = world;
         seat.SetHighlight(4);
-        game.SetMessage("Manten el clic y mueve el cursor para raspar la mancha", 1.8f);
+        game.SetMessage("Mantén el clic y mueve el cursor para limpiar la basura", 1.8f);
     }
 
     void ContinueScrub(Vector3 world)

@@ -94,7 +94,7 @@ public static class DayProgression
         // dia 4
         new DayConfig
         {
-            dia = 4, titulo = "Semana de examenes",
+            dia = 4, titulo = "Semana de exámenes",
             umbralEficiencia = 72f,
             turnDuration = 104f, rushLastSeconds = 24f,
             spawnInterval = 2.6f, firstSpawnDelay = 0.55f,
@@ -154,7 +154,7 @@ public static class DayProgression
         // dia 9
         new DayConfig
         {
-            dia = 9, titulo = "Casi al limite",
+            dia = 9, titulo = "Casi al límite",
             umbralEficiencia = 76f,
             turnDuration = 118f, rushLastSeconds = 28f,
             spawnInterval = 1.9f, firstSpawnDelay = 0.45f,
@@ -166,7 +166,7 @@ public static class DayProgression
         // dia 10 - final: las 24 mesas abiertas
         new DayConfig
         {
-            dia = 10, titulo = "Aforo al limite",
+            dia = 10, titulo = "Aforo al límite",
             umbralEficiencia = 76f,
             turnDuration = 122f, rushLastSeconds = 30f,
             spawnInterval = 1.8f, firstSpawnDelay = 0.4f,
@@ -213,6 +213,6 @@ public static class DayProgression
     public static string Etiqueta(int dia)
     {
         DayConfig c = Get(dia);
-        return "DIA " + c.dia + " / " + dias.Length + "  -  META " + Mathf.RoundToInt(c.umbralEficiencia) + "%";
+        return "DÍA " + c.dia + " / " + dias.Length + "  -  META " + Mathf.RoundToInt(c.umbralEficiencia) + "%";
     }
 }

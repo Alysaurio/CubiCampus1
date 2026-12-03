@@ -695,6 +695,17 @@ MonoBehaviour:
   groupLabel: {fileID: 0}
   groupBand: {fileID: 0}
   scrubDistance: 2.2
+  trashSprites:
+  - {fileID: -8684405604579822245, guid: 660c9c33805802b48b2bd74730fe12f1, type: 3}
+  - {fileID: 2963073727632626775, guid: af81361b1171fb246be3f089baee762e, type: 3}
+  - {fileID: 8107155664838830064, guid: 14c33622070265a40aa3738ce3e10eb1, type: 3}
+  - {fileID: -560645910523198849, guid: ccf7bf5556c989243aaec0581aed757a, type: 3}
+  - {fileID: 1229281217872298290, guid: 612bf22c49acabc48bbd597a17de0701, type: 3}
+  - {fileID: -4197472141170844976, guid: 3b3bb1e0206592447a582f2e1417b2cb, type: 3}
+  - {fileID: -7397488246891740255, guid: 10548efd100cc6c41b4cff59538862d1, type: 3}
+  - {fileID: -40454402005203806, guid: f04984a90f487db4daf6d0298ed6b55d, type: 3}
+  - {fileID: 3270642711358787687, guid: 2fbc35af1efec2c449f1293d1d300076, type: 3}
+  - {fileID: -6194791822028508519, guid: 01decea8a73836344b44016c66f2d345, type: 3}
   fill: {fileID: 729606362}
   border: {fileID: 445940676}
   outletIcon: {fileID: 0}
@@ -11043,7 +11054,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 1
     m_LineSpacing: 1
-  m_Text: DIA 1 / 10   -   META 60%
+  m_Text: DÍA 1 / 10   -   META 60%
 --- !u!222 &372611033
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -12741,6 +12752,17 @@ MonoBehaviour:
   groupLabel: {fileID: 0}
   groupBand: {fileID: 0}
   scrubDistance: 2.2
+  trashSprites:
+  - {fileID: -8684405604579822245, guid: 660c9c33805802b48b2bd74730fe12f1, type: 3}
+  - {fileID: 2963073727632626775, guid: af81361b1171fb246be3f089baee762e, type: 3}
+  - {fileID: 8107155664838830064, guid: 14c33622070265a40aa3738ce3e10eb1, type: 3}
+  - {fileID: -560645910523198849, guid: ccf7bf5556c989243aaec0581aed757a, type: 3}
+  - {fileID: 1229281217872298290, guid: 612bf22c49acabc48bbd597a17de0701, type: 3}
+  - {fileID: -4197472141170844976, guid: 3b3bb1e0206592447a582f2e1417b2cb, type: 3}
+  - {fileID: -7397488246891740255, guid: 10548efd100cc6c41b4cff59538862d1, type: 3}
+  - {fileID: -40454402005203806, guid: f04984a90f487db4daf6d0298ed6b55d, type: 3}
+  - {fileID: 3270642711358787687, guid: 2fbc35af1efec2c449f1293d1d300076, type: 3}
+  - {fileID: -6194791822028508519, guid: 01decea8a73836344b44016c66f2d345, type: 3}
   fill: {fileID: 456543065}
   border: {fileID: 952170303}
   outletIcon: {fileID: 0}
@@ -13286,6 +13308,17 @@ MonoBehaviour:
   groupLabel: {fileID: 0}
   groupBand: {fileID: 0}
   scrubDistance: 2.2
+  trashSprites:
+  - {fileID: -8684405604579822245, guid: 660c9c33805802b48b2bd74730fe12f1, type: 3}
+  - {fileID: 2963073727632626775, guid: af81361b1171fb246be3f089baee762e, type: 3}
+  - {fileID: 8107155664838830064, guid: 14c33622070265a40aa3738ce3e10eb1, type: 3}
+  - {fileID: -560645910523198849, guid: ccf7bf5556c989243aaec0581aed757a, type: 3}
+  - {fileID: 1229281217872298290, guid: 612bf22c49acabc48bbd597a17de0701, type: 3}
+  - {fileID: -4197472141170844976, guid: 3b3bb1e0206592447a582f2e1417b2cb, type: 3}
+  - {fileID: -7397488246891740255, guid: 10548efd100cc6c41b4cff59538862d1, type: 3}
+  - {fileID: -40454402005203806, guid: f04984a90f487db4daf6d0298ed6b55d, type: 3}
+  - {fileID: 3270642711358787687, guid: 2fbc35af1efec2c449f1293d1d300076, type: 3}
+  - {fileID: -6194791822028508519, guid: 01decea8a73836344b44016c66f2d345, type: 3}
   fill: {fileID: 1080619101}
   border: {fileID: 1314425693}
   outletIcon: {fileID: 0}
@@ -14247,6 +14280,17 @@ MonoBehaviour:
   groupLabel: {fileID: 0}
   groupBand: {fileID: 0}
   scrubDistance: 2.2
+  trashSprites:
+  - {fileID: -8684405604579822245, guid: 660c9c33805802b48b2bd74730fe12f1, type: 3}
+  - {fileID: 2963073727632626775, guid: af81361b1171fb246be3f089baee762e, type: 3}
+  - {fileID: 8107155664838830064, guid: 14c33622070265a40aa3738ce3e10eb1, type: 3}
+  - {fileID: -560645910523198849, guid: ccf7bf5556c989243aaec0581aed757a, type: 3}
+  - {fileID: 1229281217872298290, guid: 612bf22c49acabc48bbd597a17de0701, type: 3}
+  - {fileID: -4197472141170844976, guid: 3b3bb1e0206592447a582f2e1417b2cb, type: 3}
+  - {fileID: -7397488246891740255, guid: 10548efd100cc6c41b4cff59538862d1, type: 3}
+  - {fileID: -40454402005203806, guid: f04984a90f487db4daf6d0298ed6b55d, type: 3}
+  - {fileID: 3270642711358787687, guid: 2fbc35af1efec2c449f1293d1d300076, type: 3}
+  - {fileID: -6194791822028508519, guid: 01decea8a73836344b44016c66f2d345, type: 3}
   fill: {fileID: 615159756}
   border: {fileID: 75511583}
   outletIcon: {fileID: 0}
@@ -20567,6 +20611,17 @@ MonoBehaviour:
   groupLabel: {fileID: 0}
   groupBand: {fileID: 0}
   scrubDistance: 2.2
+  trashSprites:
+  - {fileID: -8684405604579822245, guid: 660c9c33805802b48b2bd74730fe12f1, type: 3}
+  - {fileID: 2963073727632626775, guid: af81361b1171fb246be3f089baee762e, type: 3}
+  - {fileID: 8107155664838830064, guid: 14c33622070265a40aa3738ce3e10eb1, type: 3}
+  - {fileID: -560645910523198849, guid: ccf7bf5556c989243aaec0581aed757a, type: 3}
+  - {fileID: 1229281217872298290, guid: 612bf22c49acabc48bbd597a17de0701, type: 3}
+  - {fileID: -4197472141170844976, guid: 3b3bb1e0206592447a582f2e1417b2cb, type: 3}
+  - {fileID: -7397488246891740255, guid: 10548efd100cc6c41b4cff59538862d1, type: 3}
+  - {fileID: -40454402005203806, guid: f04984a90f487db4daf6d0298ed6b55d, type: 3}
+  - {fileID: 3270642711358787687, guid: 2fbc35af1efec2c449f1293d1d300076, type: 3}
+  - {fileID: -6194791822028508519, guid: 01decea8a73836344b44016c66f2d345, type: 3}
   fill: {fileID: 997869115}
   border: {fileID: 720415723}
   outletIcon: {fileID: 0}
@@ -21712,6 +21767,17 @@ MonoBehaviour:
   groupLabel: {fileID: 0}
   groupBand: {fileID: 0}
   scrubDistance: 2.2
+  trashSprites:
+  - {fileID: -8684405604579822245, guid: 660c9c33805802b48b2bd74730fe12f1, type: 3}
+  - {fileID: 2963073727632626775, guid: af81361b1171fb246be3f089baee762e, type: 3}
+  - {fileID: 8107155664838830064, guid: 14c33622070265a40aa3738ce3e10eb1, type: 3}
+  - {fileID: -560645910523198849, guid: ccf7bf5556c989243aaec0581aed757a, type: 3}
+  - {fileID: 1229281217872298290, guid: 612bf22c49acabc48bbd597a17de0701, type: 3}
+  - {fileID: -4197472141170844976, guid: 3b3bb1e0206592447a582f2e1417b2cb, type: 3}
+  - {fileID: -7397488246891740255, guid: 10548efd100cc6c41b4cff59538862d1, type: 3}
+  - {fileID: -40454402005203806, guid: f04984a90f487db4daf6d0298ed6b55d, type: 3}
+  - {fileID: 3270642711358787687, guid: 2fbc35af1efec2c449f1293d1d300076, type: 3}
+  - {fileID: -6194791822028508519, guid: 01decea8a73836344b44016c66f2d345, type: 3}
   fill: {fileID: 1503014044}
   border: {fileID: 1523651478}
   outletIcon: {fileID: 0}
@@ -27286,6 +27352,17 @@ MonoBehaviour:
   groupLabel: {fileID: 0}
   groupBand: {fileID: 0}
   scrubDistance: 2.2
+  trashSprites:
+  - {fileID: -8684405604579822245, guid: 660c9c33805802b48b2bd74730fe12f1, type: 3}
+  - {fileID: 2963073727632626775, guid: af81361b1171fb246be3f089baee762e, type: 3}
+  - {fileID: 8107155664838830064, guid: 14c33622070265a40aa3738ce3e10eb1, type: 3}
+  - {fileID: -560645910523198849, guid: ccf7bf5556c989243aaec0581aed757a, type: 3}
+  - {fileID: 1229281217872298290, guid: 612bf22c49acabc48bbd597a17de0701, type: 3}
+  - {fileID: -4197472141170844976, guid: 3b3bb1e0206592447a582f2e1417b2cb, type: 3}
+  - {fileID: -7397488246891740255, guid: 10548efd100cc6c41b4cff59538862d1, type: 3}
+  - {fileID: -40454402005203806, guid: f04984a90f487db4daf6d0298ed6b55d, type: 3}
+  - {fileID: 3270642711358787687, guid: 2fbc35af1efec2c449f1293d1d300076, type: 3}
+  - {fileID: -6194791822028508519, guid: 01decea8a73836344b44016c66f2d345, type: 3}
   fill: {fileID: 576263665}
   border: {fileID: 1641326829}
   outletIcon: {fileID: 0}
@@ -39534,6 +39611,17 @@ MonoBehaviour:
   groupLabel: {fileID: 0}
   groupBand: {fileID: 0}
   scrubDistance: 2.2
+  trashSprites:
+  - {fileID: -8684405604579822245, guid: 660c9c33805802b48b2bd74730fe12f1, type: 3}
+  - {fileID: 2963073727632626775, guid: af81361b1171fb246be3f089baee762e, type: 3}
+  - {fileID: 8107155664838830064, guid: 14c33622070265a40aa3738ce3e10eb1, type: 3}
+  - {fileID: -560645910523198849, guid: ccf7bf5556c989243aaec0581aed757a, type: 3}
+  - {fileID: 1229281217872298290, guid: 612bf22c49acabc48bbd597a17de0701, type: 3}
+  - {fileID: -4197472141170844976, guid: 3b3bb1e0206592447a582f2e1417b2cb, type: 3}
+  - {fileID: -7397488246891740255, guid: 10548efd100cc6c41b4cff59538862d1, type: 3}
+  - {fileID: -40454402005203806, guid: f04984a90f487db4daf6d0298ed6b55d, type: 3}
+  - {fileID: 3270642711358787687, guid: 2fbc35af1efec2c449f1293d1d300076, type: 3}
+  - {fileID: -6194791822028508519, guid: 01decea8a73836344b44016c66f2d345, type: 3}
   fill: {fileID: 1417035925}
   border: {fileID: 1461376700}
   outletIcon: {fileID: 0}
@@ -39988,6 +40076,17 @@ MonoBehaviour:
   groupLabel: {fileID: 0}
   groupBand: {fileID: 0}
   scrubDistance: 2.2
+  trashSprites:
+  - {fileID: -8684405604579822245, guid: 660c9c33805802b48b2bd74730fe12f1, type: 3}
+  - {fileID: 2963073727632626775, guid: af81361b1171fb246be3f089baee762e, type: 3}
+  - {fileID: 8107155664838830064, guid: 14c33622070265a40aa3738ce3e10eb1, type: 3}
+  - {fileID: -560645910523198849, guid: ccf7bf5556c989243aaec0581aed757a, type: 3}
+  - {fileID: 1229281217872298290, guid: 612bf22c49acabc48bbd597a17de0701, type: 3}
+  - {fileID: -4197472141170844976, guid: 3b3bb1e0206592447a582f2e1417b2cb, type: 3}
+  - {fileID: -7397488246891740255, guid: 10548efd100cc6c41b4cff59538862d1, type: 3}
+  - {fileID: -40454402005203806, guid: f04984a90f487db4daf6d0298ed6b55d, type: 3}
+  - {fileID: 3270642711358787687, guid: 2fbc35af1efec2c449f1293d1d300076, type: 3}
+  - {fileID: -6194791822028508519, guid: 01decea8a73836344b44016c66f2d345, type: 3}
   fill: {fileID: 1150909879}
   border: {fileID: 1340302496}
   outletIcon: {fileID: 0}
@@ -41023,7 +41122,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 1
     m_LineSpacing: 1
-  m_Text: SALIR AL MENU
+  m_Text: SALIR AL MENÚ
 --- !u!222 &1145340658
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -41335,6 +41434,17 @@ MonoBehaviour:
   groupLabel: {fileID: 0}
   groupBand: {fileID: 0}
   scrubDistance: 2.2
+  trashSprites:
+  - {fileID: -8684405604579822245, guid: 660c9c33805802b48b2bd74730fe12f1, type: 3}
+  - {fileID: 2963073727632626775, guid: af81361b1171fb246be3f089baee762e, type: 3}
+  - {fileID: 8107155664838830064, guid: 14c33622070265a40aa3738ce3e10eb1, type: 3}
+  - {fileID: -560645910523198849, guid: ccf7bf5556c989243aaec0581aed757a, type: 3}
+  - {fileID: 1229281217872298290, guid: 612bf22c49acabc48bbd597a17de0701, type: 3}
+  - {fileID: -4197472141170844976, guid: 3b3bb1e0206592447a582f2e1417b2cb, type: 3}
+  - {fileID: -7397488246891740255, guid: 10548efd100cc6c41b4cff59538862d1, type: 3}
+  - {fileID: -40454402005203806, guid: f04984a90f487db4daf6d0298ed6b55d, type: 3}
+  - {fileID: 3270642711358787687, guid: 2fbc35af1efec2c449f1293d1d300076, type: 3}
+  - {fileID: -6194791822028508519, guid: 01decea8a73836344b44016c66f2d345, type: 3}
   fill: {fileID: 235890957}
   border: {fileID: 218434128}
   outletIcon: {fileID: 0}
@@ -45041,6 +45151,17 @@ MonoBehaviour:
   groupLabel: {fileID: 0}
   groupBand: {fileID: 0}
   scrubDistance: 2.2
+  trashSprites:
+  - {fileID: -8684405604579822245, guid: 660c9c33805802b48b2bd74730fe12f1, type: 3}
+  - {fileID: 2963073727632626775, guid: af81361b1171fb246be3f089baee762e, type: 3}
+  - {fileID: 8107155664838830064, guid: 14c33622070265a40aa3738ce3e10eb1, type: 3}
+  - {fileID: -560645910523198849, guid: ccf7bf5556c989243aaec0581aed757a, type: 3}
+  - {fileID: 1229281217872298290, guid: 612bf22c49acabc48bbd597a17de0701, type: 3}
+  - {fileID: -4197472141170844976, guid: 3b3bb1e0206592447a582f2e1417b2cb, type: 3}
+  - {fileID: -7397488246891740255, guid: 10548efd100cc6c41b4cff59538862d1, type: 3}
+  - {fileID: -40454402005203806, guid: f04984a90f487db4daf6d0298ed6b55d, type: 3}
+  - {fileID: 3270642711358787687, guid: 2fbc35af1efec2c449f1293d1d300076, type: 3}
+  - {fileID: -6194791822028508519, guid: 01decea8a73836344b44016c66f2d345, type: 3}
   fill: {fileID: 1975979629}
   border: {fileID: 138597269}
   outletIcon: {fileID: 0}
@@ -46769,6 +46890,17 @@ MonoBehaviour:
   groupLabel: {fileID: 0}
   groupBand: {fileID: 0}
   scrubDistance: 2.2
+  trashSprites:
+  - {fileID: -8684405604579822245, guid: 660c9c33805802b48b2bd74730fe12f1, type: 3}
+  - {fileID: 2963073727632626775, guid: af81361b1171fb246be3f089baee762e, type: 3}
+  - {fileID: 8107155664838830064, guid: 14c33622070265a40aa3738ce3e10eb1, type: 3}
+  - {fileID: -560645910523198849, guid: ccf7bf5556c989243aaec0581aed757a, type: 3}
+  - {fileID: 1229281217872298290, guid: 612bf22c49acabc48bbd597a17de0701, type: 3}
+  - {fileID: -4197472141170844976, guid: 3b3bb1e0206592447a582f2e1417b2cb, type: 3}
+  - {fileID: -7397488246891740255, guid: 10548efd100cc6c41b4cff59538862d1, type: 3}
+  - {fileID: -40454402005203806, guid: f04984a90f487db4daf6d0298ed6b55d, type: 3}
+  - {fileID: 3270642711358787687, guid: 2fbc35af1efec2c449f1293d1d300076, type: 3}
+  - {fileID: -6194791822028508519, guid: 01decea8a73836344b44016c66f2d345, type: 3}
   fill: {fileID: 706538644}
   border: {fileID: 727803122}
   outletIcon: {fileID: 0}
@@ -49371,6 +49503,17 @@ MonoBehaviour:
   groupLabel: {fileID: 0}
   groupBand: {fileID: 0}
   scrubDistance: 2.2
+  trashSprites:
+  - {fileID: -8684405604579822245, guid: 660c9c33805802b48b2bd74730fe12f1, type: 3}
+  - {fileID: 2963073727632626775, guid: af81361b1171fb246be3f089baee762e, type: 3}
+  - {fileID: 8107155664838830064, guid: 14c33622070265a40aa3738ce3e10eb1, type: 3}
+  - {fileID: -560645910523198849, guid: ccf7bf5556c989243aaec0581aed757a, type: 3}
+  - {fileID: 1229281217872298290, guid: 612bf22c49acabc48bbd597a17de0701, type: 3}
+  - {fileID: -4197472141170844976, guid: 3b3bb1e0206592447a582f2e1417b2cb, type: 3}
+  - {fileID: -7397488246891740255, guid: 10548efd100cc6c41b4cff59538862d1, type: 3}
+  - {fileID: -40454402005203806, guid: f04984a90f487db4daf6d0298ed6b55d, type: 3}
+  - {fileID: 3270642711358787687, guid: 2fbc35af1efec2c449f1293d1d300076, type: 3}
+  - {fileID: -6194791822028508519, guid: 01decea8a73836344b44016c66f2d345, type: 3}
   fill: {fileID: 2046955074}
   border: {fileID: 884772283}
   outletIcon: {fileID: 0}
@@ -51154,6 +51297,17 @@ MonoBehaviour:
   groupLabel: {fileID: 0}
   groupBand: {fileID: 0}
   scrubDistance: 2.2
+  trashSprites:
+  - {fileID: -8684405604579822245, guid: 660c9c33805802b48b2bd74730fe12f1, type: 3}
+  - {fileID: 2963073727632626775, guid: af81361b1171fb246be3f089baee762e, type: 3}
+  - {fileID: 8107155664838830064, guid: 14c33622070265a40aa3738ce3e10eb1, type: 3}
+  - {fileID: -560645910523198849, guid: ccf7bf5556c989243aaec0581aed757a, type: 3}
+  - {fileID: 1229281217872298290, guid: 612bf22c49acabc48bbd597a17de0701, type: 3}
+  - {fileID: -4197472141170844976, guid: 3b3bb1e0206592447a582f2e1417b2cb, type: 3}
+  - {fileID: -7397488246891740255, guid: 10548efd100cc6c41b4cff59538862d1, type: 3}
+  - {fileID: -40454402005203806, guid: f04984a90f487db4daf6d0298ed6b55d, type: 3}
+  - {fileID: 3270642711358787687, guid: 2fbc35af1efec2c449f1293d1d300076, type: 3}
+  - {fileID: -6194791822028508519, guid: 01decea8a73836344b44016c66f2d345, type: 3}
   fill: {fileID: 1688418655}
   border: {fileID: 1764144249}
   outletIcon: {fileID: 0}
@@ -52117,6 +52271,17 @@ MonoBehaviour:
   groupLabel: {fileID: 0}
   groupBand: {fileID: 0}
   scrubDistance: 2.2
+  trashSprites:
+  - {fileID: -8684405604579822245, guid: 660c9c33805802b48b2bd74730fe12f1, type: 3}
+  - {fileID: 2963073727632626775, guid: af81361b1171fb246be3f089baee762e, type: 3}
+  - {fileID: 8107155664838830064, guid: 14c33622070265a40aa3738ce3e10eb1, type: 3}
+  - {fileID: -560645910523198849, guid: ccf7bf5556c989243aaec0581aed757a, type: 3}
+  - {fileID: 1229281217872298290, guid: 612bf22c49acabc48bbd597a17de0701, type: 3}
+  - {fileID: -4197472141170844976, guid: 3b3bb1e0206592447a582f2e1417b2cb, type: 3}
+  - {fileID: -7397488246891740255, guid: 10548efd100cc6c41b4cff59538862d1, type: 3}
+  - {fileID: -40454402005203806, guid: f04984a90f487db4daf6d0298ed6b55d, type: 3}
+  - {fileID: 3270642711358787687, guid: 2fbc35af1efec2c449f1293d1d300076, type: 3}
+  - {fileID: -6194791822028508519, guid: 01decea8a73836344b44016c66f2d345, type: 3}
   fill: {fileID: 488270435}
   border: {fileID: 563598428}
   outletIcon: {fileID: 0}
@@ -54553,6 +54718,17 @@ MonoBehaviour:
   groupLabel: {fileID: 0}
   groupBand: {fileID: 0}
   scrubDistance: 2.2
+  trashSprites:
+  - {fileID: -8684405604579822245, guid: 660c9c33805802b48b2bd74730fe12f1, type: 3}
+  - {fileID: 2963073727632626775, guid: af81361b1171fb246be3f089baee762e, type: 3}
+  - {fileID: 8107155664838830064, guid: 14c33622070265a40aa3738ce3e10eb1, type: 3}
+  - {fileID: -560645910523198849, guid: ccf7bf5556c989243aaec0581aed757a, type: 3}
+  - {fileID: 1229281217872298290, guid: 612bf22c49acabc48bbd597a17de0701, type: 3}
+  - {fileID: -4197472141170844976, guid: 3b3bb1e0206592447a582f2e1417b2cb, type: 3}
+  - {fileID: -7397488246891740255, guid: 10548efd100cc6c41b4cff59538862d1, type: 3}
+  - {fileID: -40454402005203806, guid: f04984a90f487db4daf6d0298ed6b55d, type: 3}
+  - {fileID: 3270642711358787687, guid: 2fbc35af1efec2c449f1293d1d300076, type: 3}
+  - {fileID: -6194791822028508519, guid: 01decea8a73836344b44016c66f2d345, type: 3}
   fill: {fileID: 1755541321}
   border: {fileID: 260631012}
   outletIcon: {fileID: 0}
@@ -56215,6 +56391,17 @@ MonoBehaviour:
   groupLabel: {fileID: 0}
   groupBand: {fileID: 0}
   scrubDistance: 2.2
+  trashSprites:
+  - {fileID: -8684405604579822245, guid: 660c9c33805802b48b2bd74730fe12f1, type: 3}
+  - {fileID: 2963073727632626775, guid: af81361b1171fb246be3f089baee762e, type: 3}
+  - {fileID: 8107155664838830064, guid: 14c33622070265a40aa3738ce3e10eb1, type: 3}
+  - {fileID: -560645910523198849, guid: ccf7bf5556c989243aaec0581aed757a, type: 3}
+  - {fileID: 1229281217872298290, guid: 612bf22c49acabc48bbd597a17de0701, type: 3}
+  - {fileID: -4197472141170844976, guid: 3b3bb1e0206592447a582f2e1417b2cb, type: 3}
+  - {fileID: -7397488246891740255, guid: 10548efd100cc6c41b4cff59538862d1, type: 3}
+  - {fileID: -40454402005203806, guid: f04984a90f487db4daf6d0298ed6b55d, type: 3}
+  - {fileID: 3270642711358787687, guid: 2fbc35af1efec2c449f1293d1d300076, type: 3}
+  - {fileID: -6194791822028508519, guid: 01decea8a73836344b44016c66f2d345, type: 3}
   fill: {fileID: 1563844783}
   border: {fileID: 1485582131}
   outletIcon: {fileID: 0}
@@ -60551,6 +60738,17 @@ MonoBehaviour:
   groupLabel: {fileID: 0}
   groupBand: {fileID: 0}
   scrubDistance: 2.2
+  trashSprites:
+  - {fileID: -8684405604579822245, guid: 660c9c33805802b48b2bd74730fe12f1, type: 3}
+  - {fileID: 2963073727632626775, guid: af81361b1171fb246be3f089baee762e, type: 3}
+  - {fileID: 8107155664838830064, guid: 14c33622070265a40aa3738ce3e10eb1, type: 3}
+  - {fileID: -560645910523198849, guid: ccf7bf5556c989243aaec0581aed757a, type: 3}
+  - {fileID: 1229281217872298290, guid: 612bf22c49acabc48bbd597a17de0701, type: 3}
+  - {fileID: -4197472141170844976, guid: 3b3bb1e0206592447a582f2e1417b2cb, type: 3}
+  - {fileID: -7397488246891740255, guid: 10548efd100cc6c41b4cff59538862d1, type: 3}
+  - {fileID: -40454402005203806, guid: f04984a90f487db4daf6d0298ed6b55d, type: 3}
+  - {fileID: 3270642711358787687, guid: 2fbc35af1efec2c449f1293d1d300076, type: 3}
+  - {fileID: -6194791822028508519, guid: 01decea8a73836344b44016c66f2d345, type: 3}
   fill: {fileID: 114851037}
   border: {fileID: 490336423}
   outletIcon: {fileID: 0}
@@ -63907,6 +64105,17 @@ MonoBehaviour:
   groupLabel: {fileID: 0}
   groupBand: {fileID: 0}
   scrubDistance: 2.2
+  trashSprites:
+  - {fileID: -8684405604579822245, guid: 660c9c33805802b48b2bd74730fe12f1, type: 3}
+  - {fileID: 2963073727632626775, guid: af81361b1171fb246be3f089baee762e, type: 3}
+  - {fileID: 8107155664838830064, guid: 14c33622070265a40aa3738ce3e10eb1, type: 3}
+  - {fileID: -560645910523198849, guid: ccf7bf5556c989243aaec0581aed757a, type: 3}
+  - {fileID: 1229281217872298290, guid: 612bf22c49acabc48bbd597a17de0701, type: 3}
+  - {fileID: -4197472141170844976, guid: 3b3bb1e0206592447a582f2e1417b2cb, type: 3}
+  - {fileID: -7397488246891740255, guid: 10548efd100cc6c41b4cff59538862d1, type: 3}
+  - {fileID: -40454402005203806, guid: f04984a90f487db4daf6d0298ed6b55d, type: 3}
+  - {fileID: 3270642711358787687, guid: 2fbc35af1efec2c449f1293d1d300076, type: 3}
+  - {fileID: -6194791822028508519, guid: 01decea8a73836344b44016c66f2d345, type: 3}
   fill: {fileID: 770930947}
   border: {fileID: 693184203}
   outletIcon: {fileID: 0}
@@ -65576,6 +65785,17 @@ MonoBehaviour:
   groupLabel: {fileID: 0}
   groupBand: {fileID: 0}
   scrubDistance: 2.2
+  trashSprites:
+  - {fileID: -8684405604579822245, guid: 660c9c33805802b48b2bd74730fe12f1, type: 3}
+  - {fileID: 2963073727632626775, guid: af81361b1171fb246be3f089baee762e, type: 3}
+  - {fileID: 8107155664838830064, guid: 14c33622070265a40aa3738ce3e10eb1, type: 3}
+  - {fileID: -560645910523198849, guid: ccf7bf5556c989243aaec0581aed757a, type: 3}
+  - {fileID: 1229281217872298290, guid: 612bf22c49acabc48bbd597a17de0701, type: 3}
+  - {fileID: -4197472141170844976, guid: 3b3bb1e0206592447a582f2e1417b2cb, type: 3}
+  - {fileID: -7397488246891740255, guid: 10548efd100cc6c41b4cff59538862d1, type: 3}
+  - {fileID: -40454402005203806, guid: f04984a90f487db4daf6d0298ed6b55d, type: 3}
+  - {fileID: 3270642711358787687, guid: 2fbc35af1efec2c449f1293d1d300076, type: 3}
+  - {fileID: -6194791822028508519, guid: 01decea8a73836344b44016c66f2d345, type: 3}
   fill: {fileID: 559898743}
   border: {fileID: 378660082}
   outletIcon: {fileID: 0}
@@ -66126,6 +66346,17 @@ MonoBehaviour:
   groupLabel: {fileID: 0}
   groupBand: {fileID: 0}
   scrubDistance: 2.2
+  trashSprites:
+  - {fileID: -8684405604579822245, guid: 660c9c33805802b48b2bd74730fe12f1, type: 3}
+  - {fileID: 2963073727632626775, guid: af81361b1171fb246be3f089baee762e, type: 3}
+  - {fileID: 8107155664838830064, guid: 14c33622070265a40aa3738ce3e10eb1, type: 3}
+  - {fileID: -560645910523198849, guid: ccf7bf5556c989243aaec0581aed757a, type: 3}
+  - {fileID: 1229281217872298290, guid: 612bf22c49acabc48bbd597a17de0701, type: 3}
+  - {fileID: -4197472141170844976, guid: 3b3bb1e0206592447a582f2e1417b2cb, type: 3}
+  - {fileID: -7397488246891740255, guid: 10548efd100cc6c41b4cff59538862d1, type: 3}
+  - {fileID: -40454402005203806, guid: f04984a90f487db4daf6d0298ed6b55d, type: 3}
+  - {fileID: 3270642711358787687, guid: 2fbc35af1efec2c449f1293d1d300076, type: 3}
+  - {fileID: -6194791822028508519, guid: 01decea8a73836344b44016c66f2d345, type: 3}
   fill: {fileID: 718043883}
   border: {fileID: 1455500968}
   outletIcon: {fileID: 0}
@@ -69986,6 +70217,17 @@ MonoBehaviour:
   groupLabel: {fileID: 644766804}
   groupBand: {fileID: 267236962}
   scrubDistance: 2.2
+  trashSprites:
+  - {fileID: -8684405604579822245, guid: 660c9c33805802b48b2bd74730fe12f1, type: 3}
+  - {fileID: 2963073727632626775, guid: af81361b1171fb246be3f089baee762e, type: 3}
+  - {fileID: 8107155664838830064, guid: 14c33622070265a40aa3738ce3e10eb1, type: 3}
+  - {fileID: -560645910523198849, guid: ccf7bf5556c989243aaec0581aed757a, type: 3}
+  - {fileID: 1229281217872298290, guid: 612bf22c49acabc48bbd597a17de0701, type: 3}
+  - {fileID: -4197472141170844976, guid: 3b3bb1e0206592447a582f2e1417b2cb, type: 3}
+  - {fileID: -7397488246891740255, guid: 10548efd100cc6c41b4cff59538862d1, type: 3}
+  - {fileID: -40454402005203806, guid: f04984a90f487db4daf6d0298ed6b55d, type: 3}
+  - {fileID: 3270642711358787687, guid: 2fbc35af1efec2c449f1293d1d300076, type: 3}
+  - {fileID: -6194791822028508519, guid: 01decea8a73836344b44016c66f2d345, type: 3}
   fill: {fileID: 39515830}
   border: {fileID: 1924054391}
   outletIcon: {fileID: 0}
@@ -71731,6 +71973,17 @@ MonoBehaviour:
   groupLabel: {fileID: 0}
   groupBand: {fileID: 0}
   scrubDistance: 2.2
+  trashSprites:
+  - {fileID: -8684405604579822245, guid: 660c9c33805802b48b2bd74730fe12f1, type: 3}
+  - {fileID: 2963073727632626775, guid: af81361b1171fb246be3f089baee762e, type: 3}
+  - {fileID: 8107155664838830064, guid: 14c33622070265a40aa3738ce3e10eb1, type: 3}
+  - {fileID: -560645910523198849, guid: ccf7bf5556c989243aaec0581aed757a, type: 3}
+  - {fileID: 1229281217872298290, guid: 612bf22c49acabc48bbd597a17de0701, type: 3}
+  - {fileID: -4197472141170844976, guid: 3b3bb1e0206592447a582f2e1417b2cb, type: 3}
+  - {fileID: -7397488246891740255, guid: 10548efd100cc6c41b4cff59538862d1, type: 3}
+  - {fileID: -40454402005203806, guid: f04984a90f487db4daf6d0298ed6b55d, type: 3}
+  - {fileID: 3270642711358787687, guid: 2fbc35af1efec2c449f1293d1d300076, type: 3}
+  - {fileID: -6194791822028508519, guid: 01decea8a73836344b44016c66f2d345, type: 3}
   fill: {fileID: 1493375818}
   border: {fileID: 623077246}
   outletIcon: {fileID: 0}
@@ -76196,6 +76449,17 @@ MonoBehaviour:
   groupLabel: {fileID: 0}
   groupBand: {fileID: 0}
   scrubDistance: 2.2
+  trashSprites:
+  - {fileID: -8684405604579822245, guid: 660c9c33805802b48b2bd74730fe12f1, type: 3}
+  - {fileID: 2963073727632626775, guid: af81361b1171fb246be3f089baee762e, type: 3}
+  - {fileID: 8107155664838830064, guid: 14c33622070265a40aa3738ce3e10eb1, type: 3}
+  - {fileID: -560645910523198849, guid: ccf7bf5556c989243aaec0581aed757a, type: 3}
+  - {fileID: 1229281217872298290, guid: 612bf22c49acabc48bbd597a17de0701, type: 3}
+  - {fileID: -4197472141170844976, guid: 3b3bb1e0206592447a582f2e1417b2cb, type: 3}
+  - {fileID: -7397488246891740255, guid: 10548efd100cc6c41b4cff59538862d1, type: 3}
+  - {fileID: -40454402005203806, guid: f04984a90f487db4daf6d0298ed6b55d, type: 3}
+  - {fileID: 3270642711358787687, guid: 2fbc35af1efec2c449f1293d1d300076, type: 3}
+  - {fileID: -6194791822028508519, guid: 01decea8a73836344b44016c66f2d345, type: 3}
   fill: {fileID: 1557271772}
   border: {fileID: 2043429980}
   outletIcon: {fileID: 0}
@@ -77166,6 +77430,94 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &1990100101
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1990100102}
+  - component: {fileID: 1990100103}
+  m_Layer: 0
+  m_Name: SpecialEventsManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1990100102
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1990100101}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1990100103
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1990100101}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f4e9b2c1a8d4e6f9c3b5a7d8e2f1c04, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpecialEventsManager
+  minCheckInterval: 12
+  maxCheckInterval: 15
+  spawnChance: 0.6
+  maxEventsPerLevel: 2
+  guaranteedFirstMinSeconds: 25
+  guaranteedFirstMaxSeconds: 35
+  walkingSpawnChance: 0.65
+  eventsTriggeredThisLevel: 0
+  doroWalkingFrames:
+  - {fileID: 6388202837118263147, guid: f5fe3e6fadeedbe44aa3568ece008497, type: 3}
+  - {fileID: 444054143968733630, guid: f5fe3e6fadeedbe44aa3568ece008497, type: 3}
+  - {fileID: 2759541906939163313, guid: f5fe3e6fadeedbe44aa3568ece008497, type: 3}
+  - {fileID: 4636486978398612762, guid: f5fe3e6fadeedbe44aa3568ece008497, type: 3}
+  - {fileID: 5192847361029485714, guid: f5fe3e6fadeedbe44aa3568ece008497, type: 3}
+  - {fileID: 7483920156473829105, guid: f5fe3e6fadeedbe44aa3568ece008497, type: 3}
+  doroRunningFrames:
+  - {fileID: 5384000105521482412, guid: d26e0946bc192564d9fbe1c6050d511a, type: 3}
+  - {fileID: 5997799671328195946, guid: d26e0946bc192564d9fbe1c6050d511a, type: 3}
+  - {fileID: 2714595544799236131, guid: d26e0946bc192564d9fbe1c6050d511a, type: 3}
+  doroScaredFrames:
+  - {fileID: 8178554304454310832, guid: a44c2b4fa05db924ca92a98eaf8366d1, type: 3}
+  - {fileID: 7356482295994516305, guid: a44c2b4fa05db924ca92a98eaf8366d1, type: 3}
+  - {fileID: -1607373514053633849, guid: a44c2b4fa05db924ca92a98eaf8366d1, type: 3}
+  - {fileID: 4354629709809297835, guid: a44c2b4fa05db924ca92a98eaf8366d1, type: 3}
+  - {fileID: -7685613870593175218, guid: a44c2b4fa05db924ca92a98eaf8366d1, type: 3}
+  - {fileID: 5695018936343603901, guid: a44c2b4fa05db924ca92a98eaf8366d1, type: 3}
+  - {fileID: -7143550535449397083, guid: a44c2b4fa05db924ca92a98eaf8366d1, type: 3}
+  - {fileID: 7748712981306782320, guid: a44c2b4fa05db924ca92a98eaf8366d1, type: 3}
+  - {fileID: -4783541266480613570, guid: a44c2b4fa05db924ca92a98eaf8366d1, type: 3}
+  - {fileID: -3876904093996848826, guid: a44c2b4fa05db924ca92a98eaf8366d1, type: 3}
+  - {fileID: 1599474797916299625, guid: a44c2b4fa05db924ca92a98eaf8366d1, type: 3}
+  - {fileID: 6010939265964911334, guid: a44c2b4fa05db924ca92a98eaf8366d1, type: 3}
+  - {fileID: -6315053147728679523, guid: a44c2b4fa05db924ca92a98eaf8366d1, type: 3}
+  - {fileID: 8230538262708336104, guid: a44c2b4fa05db924ca92a98eaf8366d1, type: 3}
+  - {fileID: -1530186347643507545, guid: a44c2b4fa05db924ca92a98eaf8366d1, type: 3}
+  - {fileID: 1173511193893256360, guid: a44c2b4fa05db924ca92a98eaf8366d1, type: 3}
+  - {fileID: -3359142193684191369, guid: a44c2b4fa05db924ca92a98eaf8366d1, type: 3}
+  - {fileID: -8052056243173439559, guid: a44c2b4fa05db924ca92a98eaf8366d1, type: 3}
+  - {fileID: 8977481069608135114, guid: a44c2b4fa05db924ca92a98eaf8366d1, type: 3}
+  perritoComandoFrames:
+  - {fileID: 3883248084097032823, guid: 01ca232e57730ee429e87a72bf77a9a4, type: 3}
+  - {fileID: -3719886522679806604, guid: 01ca232e57730ee429e87a72bf77a9a4, type: 3}
+  - {fileID: 1934510149721171895, guid: 01ca232e57730ee429e87a72bf77a9a4, type: 3}
+  - {fileID: -6095641336907538553, guid: 01ca232e57730ee429e87a72bf77a9a4, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -77179,3 +77531,4 @@ SceneRoots:
   - {fileID: 1566152014}
   - {fileID: 572677407}
   - {fileID: 613817541}
+  - {fileID: 1990100102}

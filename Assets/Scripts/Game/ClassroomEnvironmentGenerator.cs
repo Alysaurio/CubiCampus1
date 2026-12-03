@@ -33,6 +33,7 @@ public class ClassroomEnvironmentGenerator : MonoBehaviour
     public Sprite mesa1;
     public Sprite mesa2;
     public Sprite[] sillas;
+    public Sprite[] trashSprites;
 
     [Header("Sprites de Piso, Pared y Trim")]
     public Sprite classroomWall;
@@ -139,6 +140,27 @@ public class ClassroomEnvironmentGenerator : MonoBehaviour
                 AssetDatabase.LoadAssetAtPath<Sprite>(baseDir + "Silla2.png"),
                 AssetDatabase.LoadAssetAtPath<Sprite>(baseDir + "Silla3.png")
             };
+        }
+
+        if (trashSprites == null || trashSprites.Length == 0 || trashSprites[0] == null)
+        {
+            List<Sprite> loadedTrashes = new List<Sprite>();
+            for (int i = 1; i <= 10; i++)
+            {
+                Object[] objs = AssetDatabase.LoadAllAssetsAtPath($"Assets/Sprites/trashes/trash{i}.png");
+                if (objs != null)
+                {
+                    foreach (Object o in objs)
+                    {
+                        if (o is Sprite sp)
+                        {
+                            loadedTrashes.Add(sp);
+                            break;
+                        }
+                    }
+                }
+            }
+            if (loadedTrashes.Count > 0) trashSprites = loadedTrashes.ToArray();
         }
 
         if (classroomWall == null) classroomWall = AssetDatabase.LoadAssetAtPath<Sprite>(baseDir + "Classroom_wall.png");
@@ -692,6 +714,17 @@ public class ClassroomEnvironmentGenerator : MonoBehaviour
                 }
             }
         }
+
+        // 6. Asignar sprites de basura (trashes) al componente Seat
+        Seat seatComp = mesaT.GetComponent<Seat>();
+        if (seatComp != null)
+        {
+            if (trashSprites != null && trashSprites.Length > 0)
+            {
+                seatComp.trashSprites = trashSprites;
+            }
+            seatComp.ApplyTrashVisuals();
+        }
     }
 
     // ------------------------------------------------------------------ TAREA 6: ILUMINACIÓN 2D (URP)
@@ -820,6 +853,11 @@ public class ClassroomEnvironmentGenerator : MonoBehaviour
                 so2.ApplyModifiedProperties();
 #endif
             }
+        }
+
+        if (Application.isPlaying)
+        {
+            SettingsManager.ApplyLighting();
         }
     }
 

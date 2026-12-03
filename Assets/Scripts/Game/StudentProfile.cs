@@ -78,7 +78,7 @@ public class StudentProfile
         switch (career)
         {
             case Career.MecatronicaIndustrial:
-                p.displayName = "Mecatronica Industrial";
+                p.displayName = "Mecatrónica Industrial";
                 p.shortName = "MEC";
                 p.basePoints = 120;
                 p.studyTime = 12f;
@@ -87,7 +87,7 @@ public class StudentProfile
                 break;
 
             case Career.MecatronicaGestionAutomotriz:
-                p.displayName = "Mecatronica y Gestion Automotriz";
+                p.displayName = "Mecatrónica y Gestión Automotriz";
                 p.shortName = "AUT";
                 p.basePoints = 130;
                 p.studyTime = 14f;
@@ -96,7 +96,7 @@ public class StudentProfile
                 break;
 
             case Career.MarketingDigitalAnalitico:
-                p.displayName = "Marketing Digital Analitico";
+                p.displayName = "Marketing Digital Analítico";
                 p.shortName = "MKT";
                 p.basePoints = 105;
                 p.studyTime = 10f;
@@ -105,7 +105,7 @@ public class StudentProfile
                 break;
 
             case Career.OperacionPlantasMinerales:
-                p.displayName = "Operacion de Plantas de Procesamiento de Minerales";
+                p.displayName = "Operación de Plantas de Procesamiento de Minerales";
                 p.shortName = "MIN";
                 p.basePoints = 145;
                 p.studyTime = 16f;
@@ -114,7 +114,7 @@ public class StudentProfile
                 break;
 
             case Career.GestionSeguridadSaludTrabajo:
-                p.displayName = "Gestion de Seguridad y Salud en el Trabajo";
+                p.displayName = "Gestión de Seguridad y Salud en el Trabajo";
                 p.shortName = "SST";
                 p.basePoints = 100;
                 p.studyTime = 11f;
@@ -123,7 +123,7 @@ public class StudentProfile
                 break;
 
             case Career.DisenoSimuladoresVideojuegos:
-                p.displayName = "Diseno y Desarrollo de Simuladores y Videojuegos";
+                p.displayName = "Diseño y Desarrollo de Simuladores y Videojuegos";
                 p.shortName = "SIM";
                 p.basePoints = 150;
                 p.studyTime = 15f;

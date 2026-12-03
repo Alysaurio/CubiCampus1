@@ -250,10 +250,11 @@ public class GameManager : MonoBehaviour
 
         AudioManager.Play(Sfx.DayStart, 0.85f, 1f);
 
-        SetMessage("DIA " + diaActual + ": meta " + Mathf.RoundToInt(configDia.umbralEficiencia) +
+        SetMessage("DÍA " + diaActual + ": meta " + Mathf.RoundToInt(configDia.umbralEficiencia) +
                    "%. Junta la misma carrera en cada mesa", 5f);
 
         SpawnTutorialIfNeeded();
+        SpecialEventsManager.Ensure();
     }
 
     void OnEnable()
@@ -291,7 +292,7 @@ public class GameManager : MonoBehaviour
             rush = true;
             AudioManager.Play(Sfx.Rush, 0.9f, 1f);
             AudioManager.SetMusicDuck(true);
-            SetMessage("MODO RUSH: llegan mas estudiantes (la fila espera mas)", 3f);
+            SetMessage("MODO RUSH: llegan más estudiantes (la fila espera más)", 3f);
         }
 
         int segundoActual = Mathf.CeilToInt(timeLeft);
@@ -475,7 +476,7 @@ public class GameManager : MonoBehaviour
         relocationAvailable = false;
         score -= penaltyRelocate;
         AudioManager.Play(Sfx.Error, 0.6f, 0.8f);
-        SetMessage("Reubicacion -" + penaltyRelocate, 1.6f);
+        SetMessage("Reubicación -" + penaltyRelocate, 1.6f);
     }
 
     public void RegisterAttention()
@@ -483,7 +484,7 @@ public class GameManager : MonoBehaviour
         score += 25;
         AddEfficiency(effGainAttention);
         AudioManager.Play(Sfx.Attention, 1f, 1f);
-        SetMessage("+25 atencion", 1.2f);
+        SetMessage("+25 atención", 1.2f);
     }
 
     /// <summary>
@@ -498,8 +499,8 @@ public class GameManager : MonoBehaviour
         perfectStreak = 0;
         AddEfficiency(-effLossNoCharge);
         AudioManager.Play(Sfx.Error, 0.75f, 0.9f);
-        SetMessage("BATERIA BAJA: sin enchufe -" + Mathf.RoundToInt(effLossNoCharge) +
-                   "% eficiencia. Muevelo a una mesa con cargador", 2.6f);
+        SetMessage("BATERÍA BAJA: sin enchufe -" + Mathf.RoundToInt(effLossNoCharge) +
+                   "% eficiencia. Muévelo a una mesa con cargador", 2.6f);
     }
 
     /// <summary>
@@ -651,7 +652,7 @@ public class GameManager : MonoBehaviour
         Seat target = candidates[Random.Range(0, candidates.Count)];
         target.Block();
         AudioManager.Play(Sfx.Apartado, 1f, 1f);
-        SetMessage("Apartado en la mesa " + target.seatId + "!", 2f);
+        SetMessage("¡Apartado en la mesa " + target.seatId + "!", 2f);
     }
 
     public void ContaminateNeighbor(Seat origin)
@@ -677,7 +678,7 @@ public class GameManager : MonoBehaviour
         {
             nearest.Contaminate(6f);
             AudioManager.Play(Sfx.Apartado, 0.7f, 0.85f);
-            SetMessage("El apartado contamino una mesa vecina", 2f);
+            SetMessage("El apartado contaminó una mesa vecina", 2f);
         }
     }
 

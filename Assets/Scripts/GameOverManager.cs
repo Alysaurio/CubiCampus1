@@ -184,9 +184,9 @@ public class GameOverManager : MonoBehaviour
 
         if (txtSubtitulo != null)
         {
-            if (campanaCompletada) txtSubtitulo.text = "LOS 10 DIAS SUPERADOS";
-            else if (victoria) txtSubtitulo.text = "DIA " + dia + " SUPERADO";
-            else txtSubtitulo.text = "DIA " + dia + " NO SUPERADO";
+            if (campanaCompletada) txtSubtitulo.text = "LOS 10 DÍAS SUPERADOS";
+            else if (victoria) txtSubtitulo.text = "DÍA " + dia + " SUPERADO";
+            else txtSubtitulo.text = "DÍA " + dia + " NO SUPERADO";
 
             txtSubtitulo.color = new Color(0.82f, 0.85f, 0.92f);
         }
@@ -206,7 +206,7 @@ public class GameOverManager : MonoBehaviour
         }
 
         if (txtObjetivo != null)
-            txtObjetivo.text = "OBJETIVO DEL DIA " + dia + "   " + Mathf.RoundToInt(umbral) + "%";
+            txtObjetivo.text = "OBJETIVO DEL DÍA " + dia + "   " + Mathf.RoundToInt(umbral) + "%";
 
         if (txtSiguiente != null)
         {
@@ -243,7 +243,7 @@ public class GameOverManager : MonoBehaviour
         if (txtAyuda != null)
         {
             txtAyuda.text = "ENTER para " + (victoria ? (campanaCompletada ? "reiniciar" : "avanzar") : "reintentar") +
-                            "   |   ESC para volver al menu";
+                            "   |   ESC para volver al menú";
         }
 
         if (txtBotonPrincipal != null)
@@ -253,32 +253,32 @@ public class GameOverManager : MonoBehaviour
     string TextoSiguiente()
     {
         if (campanaCompletada)
-            return "CAMPUS COMPLETADO  -  REINICIA PARA VOLVER AL DIA 1";
+            return "CAMPUS COMPLETADO  -  REINICIA PARA VOLVER AL DÍA 1";
 
         if (victoria)
         {
             DayConfig sig = DayProgression.Get(diaSiguiente);
-            return "SIGUIENTE: DIA " + sig.dia + " / " + DayProgression.TotalDias +
+            return "SIGUIENTE: DÍA " + sig.dia + " / " + DayProgression.TotalDias +
                    "   -   META " + Mathf.RoundToInt(sig.umbralEficiencia) + "%";
         }
 
         DayConfig rep = DayProgression.Get(dia);
-        return "REINTENTA EL DIA " + rep.dia + "   -   META " + Mathf.RoundToInt(rep.umbralEficiencia) + "%";
+        return "REINTENTA EL DÍA " + rep.dia + "   -   META " + Mathf.RoundToInt(rep.umbralEficiencia) + "%";
     }
 
     string EtiquetaBotonPrincipal()
     {
         if (campanaCompletada) return "REINICIAR CAMPUS";
-        return victoria ? "SIGUIENTE DIA" : "REINTENTAR DIA";
+        return victoria ? "SIGUIENTE DÍA" : "REINTENTAR DÍA";
     }
 
     string MensajeResultado()
     {
         string jugador = LeaderboardStore.NombreJugador();
 
-        if (campanaCompletada) return "Diez dias, una sola sala y ni un solo motin. " + jugador + " es leyenda del campus.";
-        if (eficiencia >= 95f) return "Sala perfecta: ni un solo conflicto. " + jugador + " esta orgulloso.";
-        if (eficiencia >= 85f) return "Gestion impecable: la biblioteca fluyo sin caos.";
+        if (campanaCompletada) return "Diez días, una sola sala y ni un solo motín. " + jugador + " es leyenda del campus.";
+        if (eficiencia >= 95f) return "Sala perfecta: ni un solo conflicto. " + jugador + " está orgulloso.";
+        if (eficiencia >= 85f) return "Gestión impecable: la biblioteca fluyó sin caos.";
         if (victoria) return "Objetivo cumplido, aunque la sala estuvo a punto de desbordarse.";
         if (eficiencia >= 40f) return "La sala se te fue de las manos. Revisa la fila antes de que abandone.";
         return "Colapso total: demasiados alumnos se fueron sin ser atendidos.";
@@ -336,19 +336,19 @@ public class GameOverManager : MonoBehaviour
 
         if (nuevoRecord && puesto == 1)
         {
-            txtRango.text = jugador + "  -  NUEVO RECORD  -  #1 DEL DIA " + dia;
+            txtRango.text = jugador + "  -  NUEVO RÉCORD  -  #1 DEL DÍA " + dia;
             txtRango.color = colOro;
             return;
         }
 
         if (puesto >= 1 && puesto <= LeaderboardStore.MaxEntradas)
         {
-            txtRango.text = jugador + "  -  PUESTO #" + puesto + " DEL DIA " + dia;
+            txtRango.text = jugador + "  -  PUESTO #" + puesto + " DEL DÍA " + dia;
             txtRango.color = ColorDePuesto(puesto);
             return;
         }
 
-        txtRango.text = jugador + "  -  FUERA DEL TOP " + LeaderboardStore.MaxEntradas + " DEL DIA " + dia;
+        txtRango.text = jugador + "  -  FUERA DEL TOP " + LeaderboardStore.MaxEntradas + " DEL DÍA " + dia;
         txtRango.color = colNeutro;
     }
 

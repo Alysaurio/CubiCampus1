@@ -38,7 +38,9 @@ public class HUDGame : MonoBehaviour
 
     [Header("Paneles")]
     public GameObject panelPausa;
+    public Slider sliderIluminacion;
 
+    Text txtIluminacion;
     float alertPulse;
 
     void Awake()
@@ -49,8 +51,72 @@ public class HUDGame : MonoBehaviour
         if (btnReiniciar != null) btnReiniciar.onClick.AddListener(ReiniciarDia);
         if (btnMenu != null) btnMenu.onClick.AddListener(VolverAlMenu);
 
+        AsegurarControlIluminacion();
+
         if (panelPausa != null) panelPausa.SetActive(false);
         if (txtEstado != null) txtEstado.gameObject.SetActive(false);
+    }
+
+    void AsegurarControlIluminacion()
+    {
+        if (panelPausa == null) return;
+
+        Transform contenedor = panelPausa.transform.Find("ContenedorPausa");
+        if (contenedor == null) contenedor = panelPausa.transform;
+
+        RectTransform rtCont = contenedor.GetComponent<RectTransform>();
+        if (rtCont != null && rtCont.sizeDelta.y < 620f)
+        {
+            rtCont.sizeDelta = new Vector2(rtCont.sizeDelta.x, 620f);
+        }
+
+        // Reacomodar botones de pausa para dar espacio limpio al slider de Iluminación
+        Transform tReanudar = contenedor.Find("BtnReanudar");
+        if (tReanudar != null)
+        {
+            RectTransform rt = tReanudar.GetComponent<RectTransform>();
+            if (rt != null) rt.anchoredPosition = new Vector2(0f, -25f);
+        }
+
+        Transform tMenu = contenedor.Find("BtnMenu");
+        if (tMenu != null)
+        {
+            RectTransform rt = tMenu.GetComponent<RectTransform>();
+            if (rt != null) rt.anchoredPosition = new Vector2(0f, -135f);
+        }
+
+        if (sliderIluminacion == null)
+        {
+            Transform existente = contenedor.Find("SliderIluminacion");
+            if (existente != null) sliderIluminacion = existente.GetComponent<Slider>();
+        }
+
+        if (sliderIluminacion == null)
+        {
+            Font fuente = txtDia != null ? txtDia.font : null;
+            sliderIluminacion = SettingsManager.CreateBrightnessSlider(
+                contenedor,
+                fuente,
+                new Vector2(0f, 82f),
+                new Vector2(460f, 40f),
+                new Vector2(0f, 128f),
+                new Vector2(460f, 36f),
+                TextAnchor.MiddleCenter,
+                24,
+                out txtIluminacion
+            );
+        }
+        else
+        {
+            float val = SettingsManager.GetBrightness();
+            sliderIluminacion.SetValueWithoutNotify(val);
+            sliderIluminacion.onValueChanged.RemoveAllListeners();
+            sliderIluminacion.onValueChanged.AddListener(v =>
+            {
+                SettingsManager.SetBrightness(v, true);
+                if (txtIluminacion != null) txtIluminacion.text = SettingsManager.FormatBrightnessText(v);
+            });
+        }
     }
 
     void Update()
@@ -135,7 +201,7 @@ public class HUDGame : MonoBehaviour
             return;
         }
 
-        txtDia.text = "DIA " + game.Dia + " / " + game.TotalDias +
+        txtDia.text = "DÍA " + game.Dia + " / " + game.TotalDias +
                       "   -   META " + Mathf.RoundToInt(game.ConfigDia.umbralEficiencia) + "%";
     }
 
@@ -148,7 +214,7 @@ public class HUDGame : MonoBehaviour
             txtAbandonos.text = "ATENDIDOS " + game.Happy + "   ABANDONOS " + game.Abandoned +
                                 "   PELEAS " + game.Fights +
                                 "   SIN CARGA " + game.NoCharger +
-                                "   REUBICACION " + (game.RelocationAvailable ? "SI" : "USADA");
+                                "   REUBICACIÓN " + (game.RelocationAvailable ? "SÍ" : "USADA");
     }
 
     void UpdateCombo()
@@ -223,6 +289,12 @@ public class HUDGame : MonoBehaviour
 
         AudioManager.Play(Sfx.UiClick, 0.9f, paused ? 0.82f : 1.15f);
         game.SetPaused(paused);
+        if (paused && sliderIluminacion != null)
+        {
+            float b = SettingsManager.GetBrightness();
+            sliderIluminacion.SetValueWithoutNotify(b);
+            if (txtIluminacion != null) txtIluminacion.text = SettingsManager.FormatBrightnessText(b);
+        }
         if (panelPausa != null) panelPausa.SetActive(paused);
     }
 
@@ -267,7 +339,7 @@ public class HUDGame : MonoBehaviour
         if (txtEstado != null)
         {
             txtEstado.gameObject.SetActive(true);
-            txtEstado.text = "DIA " + game.Dia + " FINALIZADO\nEficiencia " + Mathf.RoundToInt(game.Efficiency) + "%  |  " + game.Score + " pts";
+            txtEstado.text = "DÍA " + game.Dia + " FINALIZADO\nEficiencia " + Mathf.RoundToInt(game.Efficiency) + "%  |  " + game.Score + " pts";
         }
         if (btnBono != null) btnBono.interactable = false;
         if (btnPausa != null) btnPausa.interactable = false;

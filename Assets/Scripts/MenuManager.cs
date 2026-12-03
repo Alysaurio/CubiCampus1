@@ -31,6 +31,7 @@ public class MenuManager : MonoBehaviour
     public GameObject panelOpciones;
     public Toggle toggleFullscreen;
     public Slider sliderVolumen;
+    public Slider sliderIluminacion;
     public Toggle toggleTutorial;
     public Button btnCerrarOpciones;
 
@@ -68,6 +69,7 @@ public class MenuManager : MonoBehaviour
     int diaSeleccionado = 1;
     bool filasCreadas;
     float proximoPreviewVolumen;
+    Text txtIluminacion;
 
     void Awake()
     {
@@ -120,6 +122,76 @@ public class MenuManager : MonoBehaviour
         ActualizarProgreso();
         PrepararMarcadores();
         AsegurarToggleTutorial();
+        AsegurarControlIluminacion();
+    }
+
+    void AsegurarControlIluminacion()
+    {
+        if (panelOpciones == null) return;
+
+        Transform contenedor = panelOpciones.transform.Find("ContenedorOpciones");
+        if (contenedor == null) contenedor = panelOpciones.transform;
+
+        // Reorganizar verticalmente los controles de Opciones para que encaje Iluminación con claridad
+        Transform tFull = contenedor.Find("ToggleFullscreen");
+        if (tFull != null)
+        {
+            RectTransform rt = tFull.GetComponent<RectTransform>();
+            if (rt != null) rt.anchoredPosition = new Vector2(0f, 130f);
+        }
+
+        Transform tLblVol = contenedor.Find("LabelVolumen");
+        if (tLblVol != null)
+        {
+            RectTransform rt = tLblVol.GetComponent<RectTransform>();
+            if (rt != null) rt.anchoredPosition = new Vector2(-270f, 45f);
+        }
+
+        Transform tSlVol = contenedor.Find("SliderVolumen");
+        if (tSlVol != null)
+        {
+            RectTransform rt = tSlVol.GetComponent<RectTransform>();
+            if (rt != null) rt.anchoredPosition = new Vector2(110f, 45f);
+        }
+
+        if (toggleTutorial != null)
+        {
+            toggleTutorial.transform.SetParent(contenedor, false);
+            RectTransform rtTut = toggleTutorial.GetComponent<RectTransform>();
+            if (rtTut != null) rtTut.anchoredPosition = new Vector2(0f, -125f);
+        }
+
+        if (sliderIluminacion == null)
+        {
+            Transform existente = contenedor.Find("SliderIluminacion");
+            if (existente != null) sliderIluminacion = existente.GetComponent<Slider>();
+        }
+
+        if (sliderIluminacion == null)
+        {
+            sliderIluminacion = SettingsManager.CreateBrightnessSlider(
+                contenedor,
+                ObtenerFuente(),
+                new Vector2(110f, -38f),
+                new Vector2(500f, 44f),
+                new Vector2(-270f, -38f),
+                new Vector2(240f, 60f),
+                TextAnchor.MiddleRight,
+                22,
+                out txtIluminacion
+            );
+        }
+        else
+        {
+            float val = SettingsManager.GetBrightness();
+            sliderIluminacion.SetValueWithoutNotify(val);
+            sliderIluminacion.onValueChanged.RemoveAllListeners();
+            sliderIluminacion.onValueChanged.AddListener(v =>
+            {
+                SettingsManager.SetBrightness(v, true);
+                if (txtIluminacion != null) txtIluminacion.text = SettingsManager.FormatBrightnessText(v);
+            });
+        }
     }
 
     void AsegurarToggleTutorial()
@@ -182,11 +254,11 @@ public class MenuManager : MonoBehaviour
         {
             Text etiqueta = btnJugar.GetComponentInChildren<Text>();
             if (etiqueta != null)
-                etiqueta.text = dia > 1 ? "CONTINUAR  -  DIA " + dia : "JUGAR  -  DIA 1";
+                etiqueta.text = dia > 1 ? "CONTINUAR  -  DÍA " + dia : "JUGAR  -  DÍA 1";
         }
 
         if (txtProgreso != null)
-            txtProgreso.text = "CAMPANA  -  DIA " + dia + " / " + DayProgression.TotalDias +
+            txtProgreso.text = "CAMPAÑA  -  DÍA " + dia + " / " + DayProgression.TotalDias +
                                "   |   META " + Mathf.RoundToInt(DayProgression.Get(dia).umbralEficiencia) + "%";
     }
 
@@ -472,7 +544,7 @@ public class MenuManager : MonoBehaviour
         if (txtSubtituloMarcadores != null)
         {
             float meta = DayProgression.Get(diaSeleccionado).umbralEficiencia;
-            txtSubtituloMarcadores.text = "DIA " + diaSeleccionado + " / " + DayProgression.TotalDias +
+            txtSubtituloMarcadores.text = "DÍA " + diaSeleccionado + " / " + DayProgression.TotalDias +
                                           "   -   META " + Mathf.RoundToInt(meta) + "%" +
                                           "   -   TOP " + LeaderboardStore.MaxEntradas;
         }
@@ -489,8 +561,8 @@ public class MenuManager : MonoBehaviour
         if (txtVacioMarcadores != null)
         {
             txtVacioMarcadores.gameObject.SetActive(entradas.Count == 0);
-            txtVacioMarcadores.text = "AUN NO HAY MARCAS EN EL DIA " + diaSeleccionado +
-                                      "\nSE EL PRIMERO EN ENTRAR AL TOP";
+            txtVacioMarcadores.text = "AÚN NO HAY MARCAS EN EL DÍA " + diaSeleccionado +
+                                      "\nSÉ EL PRIMERO EN ENTRAR AL TOP";
         }
 
         if (txtTuPuesto != null)
@@ -499,12 +571,12 @@ public class MenuManager : MonoBehaviour
 
             if (mejor > 0)
             {
-                txtTuPuesto.text = jugador + "   -   TU MEJOR PUESTO EN ESTE DIA: #" + mejor;
+                txtTuPuesto.text = jugador + "   -   TU MEJOR PUESTO EN ESTE DÍA: #" + mejor;
                 txtTuPuesto.color = ColorDePuesto(mejor, true);
             }
             else
             {
-                txtTuPuesto.text = jugador + "   -   SIN MARCA EN ESTE DIA";
+                txtTuPuesto.text = jugador + "   -   SIN MARCA EN ESTE DÍA";
                 txtTuPuesto.color = ColTenue;
             }
         }
@@ -529,7 +601,7 @@ public class MenuManager : MonoBehaviour
         fila.puesto.color = puesto <= 10 ? acento : ColTenue;
         fila.puesto.fontStyle = puesto <= 3 ? FontStyle.Bold : FontStyle.Normal;
 
-        fila.nombre.text = entrada.nombre + (esJugador ? "   -   TU" : "");
+        fila.nombre.text = entrada.nombre + (esJugador ? "   -   TÚ" : "");
         fila.nombre.color = esJugador ? Color.white : (puesto <= 3 ? acento : (puesto <= 10 ? new Color(0.84f, 0.97f, 0.87f) : ColTenue));
 
         fila.puntos.text = entrada.score + " pts";
@@ -593,7 +665,14 @@ public class MenuManager : MonoBehaviour
         if (campoNombre != null) campoNombre.SoltarFoco();
         if (panelMarcadores != null) panelMarcadores.SetActive(false);
         if (panelOpciones == null) return;
-        panelOpciones.SetActive(!panelOpciones.activeSelf);
+        bool abrir = !panelOpciones.activeSelf;
+        panelOpciones.SetActive(abrir);
+        if (abrir && sliderIluminacion != null)
+        {
+            float b = SettingsManager.GetBrightness();
+            sliderIluminacion.SetValueWithoutNotify(b);
+            if (txtIluminacion != null) txtIluminacion.text = SettingsManager.FormatBrightnessText(b);
+        }
     }
 
     void OnSalirClick()

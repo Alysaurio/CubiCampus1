@@ -44,6 +44,8 @@ public class Seat : MonoBehaviour
     [Header("Limpieza")]
     [Tooltip("Distancia total de arrastre (unidades de mundo) para quitar una mancha completa.")]
     public float scrubDistance = 2.2f;
+    [Tooltip("Sprites de basura (trash1 a trash10) que aparecen aleatoriamente sobre la mesa sucia.")]
+    public Sprite[] trashSprites;
 
     [Header("Visual (asignado por el builder)")]
     public SpriteRenderer fill;
@@ -52,11 +54,124 @@ public class Seat : MonoBehaviour
     public Transform blockerRoot;
     public Transform dirtRoot;
 
+    static Sprite[] cachedTrashSprites;
+    const float TrashTargetWorldSize = 0.48f;
+
     float blockedTime;
     bool contaminatedNeighbor;
     bool cleaning;
     float cleaningLeft;
     int highlight;
+
+    void Awake()
+    {
+        EnsureTrashSprites();
+        if (dirtRoot == null) dirtRoot = transform.Find("Suciedad");
+        ApplyTrashVisuals();
+    }
+
+    public void EnsureTrashSprites()
+    {
+        if (HasValidSprites(trashSprites)) return;
+
+        if (!HasValidSprites(cachedTrashSprites))
+        {
+            List<Sprite> loaded = new List<Sprite>();
+            for (int i = 1; i <= 10; i++)
+            {
+                Sprite s = Resources.Load<Sprite>("Trashes/trash" + i);
+                if (s == null)
+                {
+                    Sprite[] allRes = Resources.LoadAll<Sprite>("Trashes/trash" + i);
+                    if (allRes != null && allRes.Length > 0) s = allRes[0];
+                }
+#if UNITY_EDITOR
+                if (s == null)
+                {
+                    Object[] objs = UnityEditor.AssetDatabase.LoadAllAssetsAtPath("Assets/Sprites/trashes/trash" + i + ".png");
+                    if (objs != null)
+                    {
+                        for (int k = 0; k < objs.Length; k++)
+                        {
+                            if (objs[k] is Sprite sp)
+                            {
+                                s = sp;
+                                break;
+                            }
+                        }
+                    }
+                }
+#endif
+                if (s != null) loaded.Add(s);
+            }
+            if (loaded.Count > 0) cachedTrashSprites = loaded.ToArray();
+        }
+
+        if (HasValidSprites(cachedTrashSprites))
+            trashSprites = cachedTrashSprites;
+    }
+
+    static bool HasValidSprites(Sprite[] arr)
+    {
+        if (arr == null || arr.Length == 0) return false;
+        for (int i = 0; i < arr.Length; i++)
+        {
+            if (arr[i] != null) return true;
+        }
+        return false;
+    }
+
+    Sprite PickRandomTrashSprite()
+    {
+        EnsureTrashSprites();
+        if (!HasValidSprites(trashSprites)) return null;
+
+        for (int tries = 0; tries < 5; tries++)
+        {
+            Sprite candidate = trashSprites[Random.Range(0, trashSprites.Length)];
+            if (candidate != null) return candidate;
+        }
+        for (int i = 0; i < trashSprites.Length; i++)
+        {
+            if (trashSprites[i] != null) return trashSprites[i];
+        }
+        return null;
+    }
+
+    void ApplyTrashSpriteToRenderer(SpriteRenderer sr)
+    {
+        if (sr == null) return;
+        Sprite sp = PickRandomTrashSprite();
+        if (sp == null) return;
+
+        sr.sprite = sp;
+        sr.color = Color.white;
+        sr.sortingLayerName = "Default";
+        sr.sortingOrder = 9;
+
+        Vector3 bSize = sp.bounds.size;
+        float maxDim = Mathf.Max(0.01f, Mathf.Max(bSize.x, bSize.y));
+        float scale = TrashTargetWorldSize / maxDim;
+        Vector3 finalScale = new Vector3(scale, scale, 1f);
+        sr.transform.localScale = finalScale;
+
+        TrashVisualPulse pulse = sr.GetComponent<TrashVisualPulse>();
+        if (pulse == null) pulse = sr.gameObject.AddComponent<TrashVisualPulse>();
+        pulse.SetBaseTransform(finalScale, sr.transform.localEulerAngles.z);
+    }
+
+    public void ApplyTrashVisuals()
+    {
+        EnsureTrashSprites();
+        if (dirtRoot == null) dirtRoot = transform.Find("Suciedad");
+        if (dirtRoot == null) return;
+
+        for (int i = 0; i < dirtRoot.childCount; i++)
+        {
+            SpriteRenderer sr = dirtRoot.GetChild(i).GetComponent<SpriteRenderer>();
+            if (sr != null) ApplyTrashSpriteToRenderer(sr);
+        }
+    }
 
     public bool dirty { get { return dirtAmount > 0.001f; } }
 
@@ -316,25 +431,19 @@ public class Seat : MonoBehaviour
 
     void BuildDirt()
     {
+        EnsureTrashSprites();
+
         GameObject root = new GameObject("Suciedad");
         root.transform.SetParent(transform, false);
         dirtRoot = root.transform;
 
-        // Manchas que se van quitando una a una mientras el jugador "raspa".
-        Color dust = new Color(0.62f, 0.52f, 0.36f, 0.95f);
+        // Residuos (trashes) que se van quitando uno a uno mientras el jugador "raspa".
         Vector2[] posiciones = {
             new Vector2(-0.30f, 0.12f),
-            new Vector2(0.02f, -0.16f),
+            new Vector2(0.02f, -0.14f),
             new Vector2(0.32f, 0.14f),
             new Vector2(-0.08f, 0.22f),
-            new Vector2(0.20f, -0.22f)
-        };
-        Vector2[] tamanos = {
-            new Vector2(0.28f, 0.18f),
-            new Vector2(0.34f, 0.16f),
-            new Vector2(0.18f, 0.12f),
-            new Vector2(0.14f, 0.10f),
-            new Vector2(0.22f, 0.14f)
+            new Vector2(0.20f, -0.20f)
         };
         float[] giros = { 14f, -9f, 22f, -18f, 8f };
 
@@ -342,8 +451,23 @@ public class Seat : MonoBehaviour
         for (int i = 0; i < posiciones.Length; i++)
         {
             Vector3 p = new Vector3(posiciones[i].x * escalaX, posiciones[i].y, 0f);
-            SpriteRenderer blob = PixelFactory.Quad("Polvo" + (i + 1), dirtRoot, p, tamanos[i], dust, 9);
-            blob.transform.localRotation = Quaternion.Euler(0f, 0f, giros[i]);
+            GameObject trashGO = new GameObject("Basura" + (i + 1));
+            trashGO.transform.SetParent(dirtRoot, false);
+            trashGO.transform.localPosition = p;
+            trashGO.transform.localRotation = Quaternion.Euler(0f, 0f, giros[i]);
+
+            SpriteRenderer sr = trashGO.AddComponent<SpriteRenderer>();
+            sr.sortingOrder = 9;
+            if (HasValidSprites(trashSprites))
+            {
+                ApplyTrashSpriteToRenderer(sr);
+            }
+            else
+            {
+                sr.sprite = PixelFactory.White;
+                sr.color = new Color(0.62f, 0.52f, 0.36f, 0.95f);
+                trashGO.transform.localScale = new Vector3(0.26f, 0.16f, 1f);
+            }
         }
 
         dirtRoot.gameObject.SetActive(false);
@@ -549,8 +673,8 @@ public class Seat : MonoBehaviour
 
     public string RejectReason(StudentProfile p)
     {
-        if (blocked) return "Mesa apartada: manten clic para liberarla";
-        if (dirty) return "Mesa sucia: manten clic y mueve para limpiar";
+        if (blocked) return "Mesa apartada: mantén clic para liberarla";
+        if (dirty) return "Mesa sucia: mantén clic y mueve para limpiar";
         if (IsCondemned) return "Mesa contaminada por un apartado";
         if (occupants.Count >= capacity) return "Mesa ocupada";
         return "No disponible";
@@ -567,12 +691,12 @@ public class Seat : MonoBehaviour
 
         if (exclusive && p.career != exclusiveCareer)
             return "Mesa exclusiva de " + StudentProfile.ShortCode(exclusiveCareer) +
-                   ": se pelearan (-10% eficiencia)";
+                   ": se pelearán (-10% eficiencia)";
 
         if (needsCharge && !hasOutlet)
-            return "Bateria baja: necesita una mesa con enchufe";
+            return "Batería baja: necesita una mesa con enchufe";
 
-        if (HasCareerConflict) return "Mesa con otra carrera: se pelearan (-10% eficiencia)";
+        if (HasCareerConflict) return "Mesa con otra carrera: se pelearán (-10% eficiencia)";
         return "Mesa inadecuada";
     }
 
@@ -640,6 +764,7 @@ public class Seat : MonoBehaviour
     {
         if (occupants.Count > 0) return;
         dirtAmount = 1f;
+        ApplyTrashVisuals();
         RefreshVisual();
     }
 
